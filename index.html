@@ -18,18 +18,18 @@
             background: #03090B;
             color: #FFFFFF;
             margin: 0;
-            padding: 28px 16px;
+            padding: 10px 12px 24px;
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
+            justify-content: flex-start;
             min-height: 100vh;
         }
 
         .container {
             width: 100%;
-            max-width: 460px;
-            padding: 20px;
+            max-width: 480px;
+            padding: 4px 8px;
             text-align: center;
         }
 
@@ -37,15 +37,16 @@
             display: block;
             width: 100%;
             max-width: 340px;
-            height: auto;
-            margin: 0 auto 24px;
+            height: 190px;
+            object-fit: cover;
+            object-position: center 52%;
+            margin: 0 auto 8px;
         }
 
-        /* Moldura para destacar o cartão */
         .card-frame {
             width: 100%;
-            max-width: 400px;
-            margin: 0 auto 30px;
+            max-width: 460px;
+            margin: 0 auto 26px;
             padding: 9px;
             background: #202A33;
             border: 1px solid rgba(213, 183, 122, 0.65);
@@ -116,16 +117,22 @@
         }
 
         @media (min-width: 769px) {
+            body {
+                padding-top: 18px;
+            }
+
             .container {
-                max-width: 700px;
+                max-width: 760px;
             }
 
             .brand-logo {
-                max-width: 390px;
+                max-width: 370px;
+                height: 205px;
+                margin-bottom: 8px;
             }
 
             .card-frame {
-                max-width: 520px;
+                max-width: 600px;
             }
 
             .action-btn {
