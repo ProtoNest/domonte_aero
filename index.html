@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#03090B">
+    <meta name="description" content="DOMONTE Imagens Aéreas. Uma nova perspectiva. Santa Maria e região.">
+    <title>DOMONTE | Imagens Aéreas</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #03090B;
+            color: #FFFFFF;
+            margin: 0;
+            padding: 28px 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 460px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .brand-logo {
+            display: block;
+            width: 100%;
+            max-width: 340px;
+            height: auto;
+            margin: 0 auto 24px;
+        }
+
+        .card-preview {
+            display: block;
+            width: 100%;
+            max-width: 380px;
+            height: auto;
+            border-radius: 10px;
+            margin: 0 auto 28px;
+            box-shadow: 0 8px 26px rgba(0, 0, 0, 0.38);
+        }
+
+        .welcome {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .description {
+            color: #AAB3BC;
+            font-size: 14px;
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+
+        .action-btn {
+            display: block;
+            width: 100%;
+            padding: 15px 18px;
+            margin: 0 auto 14px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.22);
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        .action-btn:active { transform: scale(0.98); }
+        .action-btn:hover { opacity: 0.9; }
+
+        .btn-instagram {
+            background: #D5B77A;
+            color: #111820;
+        }
+
+        .btn-whats {
+            background: #697783;
+            color: #FFFFFF;
+        }
+
+        .footer {
+            color: #697783;
+            font-size: 11px;
+            line-height: 1.5;
+            margin-top: 22px;
+        }
+
+        @media (min-width: 769px) {
+            .container { max-width: 700px; }
+            .brand-logo { max-width: 390px; }
+            .card-preview { max-width: 520px; }
+            .action-btn { max-width: 400px; }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <img src="logo.png"
+             alt="DOMONTE Imagens Aéreas — Uma nova perspectiva"
+             class="brand-logo">
+
+        <img src="cartao_de_visita.png"
+             alt="Cartão de visita DOMONTE Imagens Aéreas"
+             class="card-preview">
+
+        <div class="welcome">Bem-vindo à DOMONTE</div>
+        <div class="description">
+            Uma nova perspectiva.<br>
+            Como deseja continuar?
+        </div>
+
+        <a href="https://www.instagram.com/domonte.imagens/"
+           target="_blank" rel="noopener noreferrer"
+           class="action-btn btn-instagram">
+            Conhecer nosso Instagram
+        </a>
+
+        <a href="https://wa.me/555996294266?text=Ol%C3%A1%21%20Vim%20pelo%20cart%C3%A3o%20digital%20da%20DOMONTE."
+           target="_blank" rel="noopener noreferrer"
+           class="action-btn btn-whats">
+            Falar pelo WhatsApp
+        </a>
+
+        <div class="footer">
+            DOMONTE IMAGENS AÉREAS<br>
+            Santa Maria e região | RS
+        </div>
+    </main>
+</body>
+</html>
